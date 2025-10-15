@@ -1,0 +1,3 @@
+/workspaces/cpp-PersonalFinanceManager/build/CMakeFiles/finance_manager.dir
+/workspaces/cpp-PersonalFinanceManager/build/CMakeFiles/edit_cache.dir
+/workspaces/cpp-PersonalFinanceManager/build/CMakeFiles/rebuild_cache.dir

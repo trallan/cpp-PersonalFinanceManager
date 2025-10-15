@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/finance_manager.dir/main.cpp.o CMakeFiles/finance_manager.dir/src/Transaction.cpp.o CMakeFiles/finance_manager.dir/src/Account.cpp.o CMakeFiles/finance_manager.dir/src/Budget.cpp.o -o finance_manager 
